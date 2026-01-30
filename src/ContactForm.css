@@ -1,0 +1,135 @@
+:root {
+    --bg: #e9f7ef;
+    --card: #ffffff;
+    --border: #9fb3ad;
+    --text: #243c3a;
+    --green: #0b7c66;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        sans-serif;
+}
+
+.contact-page {
+    min-height: 100vh;
+    background: var(--bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.contact-card {
+    width: 100%;
+    max-width: 720px;
+    background: var(--card);
+    border-radius: 16px;
+    padding: 40px 36px;
+}
+
+.contact-card h2 {
+    margin: 0 0 28px;
+    color: var(--text);
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.field {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    color: var(--text);
+    margin-bottom: 6px;
+}
+
+label span {
+    color: var(--green);
+}
+
+input,
+textarea {
+    width: 100%;
+    height: 48px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    padding: 0 14px;
+    font-size: 15px;
+    outline: none;
+}
+
+textarea {
+    height: 140px;
+    padding: 12px 14px;
+    resize: none;
+}
+
+.radio-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.radio-card {
+    height: 48px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 14px;
+    cursor: pointer;
+    font-size: 15px;
+    position: relative;
+}
+
+.radio-card input {
+    position: absolute;
+    opacity: 0;
+}
+
+.radio-card span {
+    width: 16px;
+    height: 16px;
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.radio-card input:checked+span {
+    border-color: var(--green);
+    background: radial-gradient(var(--green) 45%, transparent 46%);
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    margin: 18px 0 28px;
+}
+
+.checkbox input {
+    width: 16px;
+    height: 16px;
+}
+
+.submit-btn {
+    width: 100%;
+    height: 52px;
+    border: none;
+    border-radius: 12px;
+    background: var(--green);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
